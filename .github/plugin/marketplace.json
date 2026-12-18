@@ -6,20 +6,20 @@
   },
   "metadata": {
     "description": "Agent Smith — AI-powered multi-agent development workflow plugin for GitHub Copilot CLI",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "agent-smith",
-      "description": "AI-powered multi-agent development methodology. 3 agents, 12 skills — define, plan, build, test, secure, deploy, audit.",
-      "version": "1.0.0",
+      "description": "AI-powered multi-agent development methodology. 4 agents, 15 skills — define, plan, build, test, secure, deploy, audit, and make short films with AI.",
+      "version": "1.1.0",
       "source": ".",
       "author": {
         "name": "Sami El Fekih",
         "url": "https://github.com/saelfeki"
       },
       "license": "MIT",
-      "keywords": ["workflow", "multi-agent", "tdd", "devops", "security", "audit"],
+      "keywords": ["workflow", "multi-agent", "tdd", "devops", "security", "audit", "film", "video"],
       "category": "development"
     }
   ]

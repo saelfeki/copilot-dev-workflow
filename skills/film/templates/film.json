@@ -1,0 +1,17 @@
+{
+  "title": "",
+  "brand": "",
+  "format": {"width": 1080, "height": 1920, "fps": 24, "duration": 20.0},
+  "languages": ["en"],
+  "gates": {},
+  "set": {
+    "name": "",
+    "room": [[-200, -200], [200, -200], [200, 200], [-200, 200]],
+    "light": {"at": [260, 0], "label": "Window (key light)"},
+    "objects": [],
+    "characters": []
+  },
+  "cameras": {},
+  "shots": [],
+  "music": null
+}

@@ -30,7 +30,7 @@
   ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 ```
 
-An AI-powered multi-agent development methodology packaged as a **GitHub Copilot CLI plugin**. Like Agent Smith, the agents multiply — 3 specialized agents and 12 on-demand skills covering the full software development lifecycle.
+An AI-powered multi-agent development methodology packaged as a **GitHub Copilot CLI plugin**. Like Agent Smith, the agents multiply — 4 specialized agents and 15 on-demand skills covering the full software development lifecycle, plus a gated workflow for making short films and commercials with AI models.
 
 ---
 
@@ -60,6 +60,7 @@ Switch to an agent for extended, focused sessions.
 | 🖊️ **Product Writer** | Interactive sessions to define PRD, Product Design, and Technical Design docs | Starting a new app, defining features, updating specs |
 | 🎯 **Orchestrator** | Backlog management, task tracking, progress reporting | "What's next?", tracking progress, picking tasks |
 | 🏛️ **Code Architect** | Reads actual code, identifies patterns, documents architecture | Periodic architecture reviews, documenting code patterns |
+| 🎞️ **Story Editor** | Develops or diagnoses film scenarios (documentary, commercial, fiction); returns writing, not a shoot plan | Before scripting a film, or when a pitch didn't land (start it yourself with `/agent`) |
 
 ### Skills (on-demand workflows)
 
@@ -79,6 +80,16 @@ Invoke a skill when you need a specific workflow.
 | 🔄 **Backlog Regen** | Regenerate stale backlogs from code reality | When backlog is out of sync |
 | 🚀 **DevOps** | CI/CD, Docker, IaC, deployment, monitoring | Setting up infrastructure |
 | 🔴 **Red Team** | Adversarial security testing | Pre-launch security review |
+
+### Film skills (short films and commercials made with AI)
+
+A gated production workflow: every step is planned, shown and approved before anything is generated for the next one. It works with any image, video and voice models; when a project has its own film toolkit, the skills use its commands. A craft guide, a story development guide and brief/script templates ship with the `film` skill.
+
+| Skill | Description | Use When... |
+|-------|-------------|-------------|
+| 🎬 **Film** | Story development, brief and script, project status and approvals at each gate | Film ideas, treatments, scripts, "where is this film?" |
+| 🗺️ **Film Board** | Set bible, cameras, shot cards, floor plan, sequence board, timed animatic, continuity checks | Storyboarding and locking the timing before any generation |
+| 🖼️ **Film Keyframes** | Look, staging sketches, empty plates, character sheets, start pictures with an image model | After the animatic is approved, before video generation |
 
 ## 🔄 Workflow Lifecycle
 
@@ -127,6 +138,13 @@ Invoke a skill when you need a specific workflow.
 ### Journey 4: Fixing a Bug
 
 1. **Debugging** → Reproduce → Test gap analysis → Fix tests FIRST → Fix code → Verify
+
+### Journey 5: Making a Short Film or Commercial
+
+1. **Film** → Develop the story (optionally a second read from the **Story Editor** agent), then approve the brief and script
+2. **Film Board** → Set, cameras and shots → floor plan and sequence board → animatic (timing locked)
+3. **Film Keyframes** → Look → staging sketches → plates and character sheets → start pictures
+4. **Motion → voice → edit → sound → delivery**, following the craft guide; every gate recorded in `film.json`
 
 ## 📂 Generated Project Structure
 
