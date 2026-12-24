@@ -186,9 +186,9 @@ def build_banner(color=True):
 
     boot_lines = [
         f'{c(WHITE)}> CLONING AGENTS .......................................{c(BGREEN)} [OK]',
-        f'{c(WHITE)}> AGENTS  [{c(BGREEN)}3{c(WHITE)}]  {c(MAGENTA)}writer{c(WHITE)} . {c(MAGENTA)}orchestrator{c(WHITE)} . {c(MAGENTA)}architect{c(WHITE)} .......{c(BGREEN)} [OK]',
-        f'{c(WHITE)}> SKILLS [{c(BGREEN)}12{c(WHITE)}]  {c(CYAN)}onboard{c(WHITE)} . {c(CYAN)}spec{c(WHITE)} . {c(CYAN)}build{c(WHITE)} . {c(CYAN)}test{c(WHITE)} ..........{c(BGREEN)} [OK]',
-        f'{c(WHITE)}>              {c(CYAN)}debug{c(WHITE)} . {c(CYAN)}audit{c(WHITE)} . {c(RED)}devops{c(WHITE)} . {c(RED)}red-team{c(WHITE)} ......{c(BGREEN)} [OK]',
+        f'{c(WHITE)}> AGENTS  [{c(BGREEN)}4{c(WHITE)}]  {c(MAGENTA)}writer{c(WHITE)}.{c(MAGENTA)}orchestrator{c(WHITE)}.{c(MAGENTA)}architect{c(WHITE)}.{c(MAGENTA)}story{c(WHITE)} .....{c(BGREEN)} [OK]',
+        f'{c(WHITE)}> SKILLS [{c(BGREEN)}15{c(WHITE)}]  {c(CYAN)}onboard{c(WHITE)} . {c(CYAN)}spec{c(WHITE)} . {c(CYAN)}build{c(WHITE)} . {c(CYAN)}test{c(WHITE)} . {c(CYAN)}review{c(WHITE)} ..{c(BGREEN)} [OK]',
+        f'{c(WHITE)}>              {c(CYAN)}debug{c(WHITE)}.{c(CYAN)}audit{c(WHITE)}.{c(RED)}devops{c(WHITE)}.{c(RED)}red-team{c(WHITE)}.{c(YELLOW)}film{c(WHITE)} ........{c(BGREEN)} [OK]',
         f'{c(WHITE)}> {c(BGREEN)}MULTIPLYING{c(WHITE)} ..........................................{c(BGREEN)} [OK]',
     ]
     for bl in boot_lines:
@@ -214,7 +214,7 @@ def build_banner(color=True):
     # -- Footer --
     lines.append(box_mid(bc, fc, rs))
     lines.append(box_line(f'{c(DGREEN)}AI-powered multi-agent development methodology', bc, fc, rs))
-    footer_url = f'{c(DGREEN)}github.com/saelfeki/copilot-dev-workflow            {c(WHITE)}v1.0.0'
+    footer_url = f'{c(DGREEN)}github.com/saelfeki/copilot-dev-workflow            {c(WHITE)}v1.1.0'
     lines.append(box_line(footer_url, bc, fc, rs))
     credits = f'{c(DGREEN)}Credits: {c(CYAN)}Sami El Fekih'
     lines.append(box_line(credits, bc, fc, rs))

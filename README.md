@@ -32,6 +32,8 @@
 
 An AI-powered multi-agent development methodology packaged as a **GitHub Copilot CLI plugin**. Like Agent Smith, the agents multiply — 4 specialized agents and 15 on-demand skills covering the full software development lifecycle, plus a gated workflow for making short films and commercials with AI models.
 
+> 🎬 **Watch the 58 s narrated CLI walkthrough:** [English](https://sami.elfekih.fr/portfolio/agent-smith/) · [Français](https://sami.elfekih.fr/fr/portfolio/agent-smith/)
+
 ---
 
 ## 🚀 Quick Start
@@ -92,6 +94,8 @@ A gated production workflow: every step is planned, shown and approved before an
 | 🖼️ **Film Keyframes** | Look, staging sketches, empty plates, character sheets, start pictures with an image model | After the animatic is approved, before video generation |
 
 ## 🔄 Workflow Lifecycle
+
+![Agent Smith v1.1.0 Multi-Agent Lifecycle](assets/workflow.webp)
 
 ```
   ┌──────────────────────────────────────────────────────────────────┐
